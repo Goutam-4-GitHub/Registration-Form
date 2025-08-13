@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Registration-Form/static/css/main.c83b9913.chunk.css",
+    "main.js": "/Registration-Form/static/js/main.07bd94dc.chunk.js",
+    "main.js.map": "/Registration-Form/static/js/main.07bd94dc.chunk.js.map",
+    "runtime-main.js": "/Registration-Form/static/js/runtime-main.ffa1b22e.js",
+    "runtime-main.js.map": "/Registration-Form/static/js/runtime-main.ffa1b22e.js.map",
+    "static/js/2.1307b55d.chunk.js": "/Registration-Form/static/js/2.1307b55d.chunk.js",
+    "static/js/2.1307b55d.chunk.js.map": "/Registration-Form/static/js/2.1307b55d.chunk.js.map",
+    "index.html": "/Registration-Form/index.html",
+    "static/css/main.c83b9913.chunk.css.map": "/Registration-Form/static/css/main.c83b9913.chunk.css.map",
+    "static/js/2.1307b55d.chunk.js.LICENSE.txt": "/Registration-Form/static/js/2.1307b55d.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.ffa1b22e.js",
+    "static/js/2.1307b55d.chunk.js",
+    "static/css/main.c83b9913.chunk.css",
+    "static/js/main.07bd94dc.chunk.js"
+  ]
+}
